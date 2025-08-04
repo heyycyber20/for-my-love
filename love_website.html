@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For My Love</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #ffb6c1, #ffe4e1);
+      color: #4B2E2E;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      text-align: center;
+      padding: 2rem;
+    }
+    .page {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .page.active {
+      display: flex;
+    }
+    button {
+      margin-top: 2rem;
+      padding: 0.8rem 2rem;
+      background-color: #ff4d6d;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    blockquote {
+      font-style: italic;
+      color: #6b1e1e;
+      margin-top: 1rem;
+    }
+    audio {
+      position: fixed;
+      bottom: 10px;
+      left: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="page active" id="page0">
+    <h1>I LOVE YOU ❤️</h1>
+    <button onclick="nextPage()">Next</button>
+  </div>
+
+  <div class="page" id="page1">
+    <p>My love, every time I close my eyes, I find myself standing in a world made of your laughter, your kindness, your silence. You're not just the one I love—you are the calm to my chaos, the softness in my storms. When I say I love you, I don’t mean just in words. I mean in the quiet way my soul reaches for you even in your absence.</p>
+    <blockquote>“I wish I could show you when you are lonely or in darkness the astonishing light of your own being.” — Hafiz</blockquote>
+    <button onclick="nextPage()">Next</button>
+  </div>
+
+  <div class="page" id="page2">
+    <p>My love, you are the most beautiful thought that has ever occurred to me. You’re the morning sun that kisses my heart awake and the night sky that wraps me in comfort. When I speak to you, it’s like the world fades and it’s just your heartbeat echoing in my chest. I didn’t just fall for you—I found myself in you.</p>
+    <blockquote>“You are not a drop in the ocean. You are the entire ocean in a drop.” — Rumi</blockquote>
+    <button onclick="nextPage()">Next</button>
+  </div>
+
+  <div class="page" id="page3">
+    <p>You and I, my love, were written in the stars long before the sky knew how to shine. There's a strange peace in loving you—like my soul finally found its home. I don’t need grand gestures or fairytales… just this love between us, raw and real and ever-growing.</p>
+    <blockquote>“In your light, I learn how to love. In your beauty, how to make poems.” — Rumi</blockquote>
+    <button onclick="nextPage()">Next</button>
+  </div>
+
+  <div class="page" id="page4">
+    <p>My love, there are thousands of words in this world, yet none of them can ever fully describe what I feel for you. You are not just part of my life—you are the story. You’re the meaning behind every smile, every heartbeat, every wish I never dared to say out loud.</p>
+    <blockquote>“I saw that you were perfect, so I loved you. Then I saw that you were not perfect, and I loved you even more.” — Angelita Lim</blockquote>
+    <button onclick="nextPage()">Next</button>
+  </div>
+
+  <div class="page" id="page5">
+    <p>With you, my love, I’ve discovered a version of myself that I never knew existed—a softer, fuller, braver heart. You make life poetic, even in silence. No matter where life takes us, one thing will never change: my soul will always lean toward yours.</p>
+    <blockquote>“Lovers don’t finally meet somewhere. They’re in each other all along.” — Rumi</blockquote>
+    <button onclick="nextPage()">Next</button>
+  </div>
+
+  <div class="page" id="page6">
+    <p>My love, being with you feels like time stops and everything falls into place. You’re the reason behind my patience, my hope, my strength. I never believed in destiny—until your name became my prayer. And no matter what happens, I want you to always remember this: you are loved more than words can say.</p>
+    <blockquote>“I would rather spend one lifetime with you than face all the ages of this world alone.” — J.R.R. Tolkien</blockquote>
+    <button onclick="goToStart()">Back to Start</button>
+  </div>
+
+  <audio autoplay loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <script>
+    let currentPage = 0;
+    function nextPage() {
+      document.getElementById("page" + currentPage).classList.remove("active");
+      currentPage++;
+      document.getElementById("page" + currentPage).classList.add("active");
+    }
+    function goToStart() {
+      document.getElementById("page" + currentPage).classList.remove("active");
+      currentPage = 0;
+      document.getElementById("page" + currentPage).classList.add("active");
+    }
+  </script>
+</body>
+</html>
